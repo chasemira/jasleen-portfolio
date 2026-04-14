@@ -15,7 +15,7 @@ const HeroContent = () => {
     <motion.div
       initial="hidden"
       animate="visible"
-      className="flex flex-row items-center justify-center px-20 mt-40 w-full z-[20]"
+      className="flex flex-col md:flex-row items-center justify-center px-6 md:px-20 mt-0 pb-10 pt-4 md:mt-40 md:pb-0 md:pt-0 w-full z-[20] relative"
     >
       <div className="h-full w-full flex flex-col gap-5 justify-center m-auto text-start">
         <motion.div
@@ -30,7 +30,7 @@ const HeroContent = () => {
 
         <motion.div
           variants={slideInFromLeft(0.5)}
-          className="flex flex-col gap-6 mt-6 text-6xl font-bold text-gray-400 max-w-[600px] w-auto h-auto audiowide-regular"
+          className="flex flex-col gap-6 mt-6 text-4xl md:text-6xl font-bold text-gray-400 max-w-[600px] w-auto h-auto audiowide-regular"
         >
             <span>
               Hello!
@@ -48,8 +48,7 @@ const HeroContent = () => {
           full-stack development, machine learning, and cybersecurity. I love taking initiative and efficiently bringing ideas to life, 
           whether it is leading frontend development for SFU Hub or building real-world solutions like LearnVerse to tackle UN challenges like quality education.
           
-          As the Director of Marketing for DSSS, I help promote events and boost engagement. Outside of tech, I am into astronomy, reading, 
-          gaming, and watching movies. 
+          At SFURS, I develop core C++ software for autonomous robot soccer, and outside of tech I enjoy astronomy, reading, gaming, and movies.
           My all time favourite game is Tomb Raider!
         </motion.p>
         {/* <motion.a
@@ -62,7 +61,7 @@ const HeroContent = () => {
 
       <motion.div
         variants={slideInFromRight(0.8)}
-        className="w-full h-full flex justify-center items-center -mr-[600px]"
+        className="hidden md:flex w-full h-full justify-center items-center -mr-[600px]"
       >
         <Image
           src="/lara.png"

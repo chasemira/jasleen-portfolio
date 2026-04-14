@@ -5,8 +5,8 @@ interface Props {
   src: string;
   title: string;
   description: string;
-  githubUrl: string;
-  websiteUrl?: string; // Add ? to make it optional
+  githubUrl?: string;
+  websiteUrl?: string;
 }
 
 const ProjectCard = ({ src, title, description, githubUrl, websiteUrl}: Props) => {
@@ -24,7 +24,7 @@ const ProjectCard = ({ src, title, description, githubUrl, websiteUrl}: Props) =
         <h1 className="text-2xl font-semibold text-white">{title}</h1>
         <p className="mt-2 text-sm text-gray-400">{description}</p>
         
-        {/* Add GitHub link */}
+        {githubUrl && (
       <a 
         href={githubUrl}
         target="_blank"
@@ -36,6 +36,7 @@ const ProjectCard = ({ src, title, description, githubUrl, websiteUrl}: Props) =
           </svg>
           View on GitHub
         </a>
+        )}
 
         {/* Website link - only show if websiteUrl exists */}
         {websiteUrl && (

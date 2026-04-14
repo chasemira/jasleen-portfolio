@@ -81,9 +81,21 @@ const Projects = () => {
           websiteUrl="https://sfuhub.ca/"
         />
         <ProjectCard
+          src="/music-mania.png"
+          title="Music Mania"
+          description="Local two-player Pygame couch game: choose artists, stream Deezer previews and covers, then fight for an 8×5 grid while the music follows whoever’s ahead. Spinning sprites, A/L controls, 40-second rounds—hackathon chaos on purpose."
+          githubUrl="https://github.com/chasemira/music-mania"
+        />
+        <ProjectCard
+          src="/crime-investigation-chatbot.png"
+          title="Killswitch"
+          description="A Crime-Investigation chatbot: an interactive experience with paginated case files and suspect notes, paired with a Streamlit + Groq chatbot for investigative dialogue."
+          githubUrl="https://github.com/chasemira/Crime-Investigation-Chatbot"
+        />
+        <ProjectCard
           src="/invisible.png"
           title="Invisible Cloak"
-          description="inspired by the Invisibility Cloak from Harry Potter, it uses computer vision techniques to make a specific color in a video feed 
+          description="Inspired by the Invisibility Cloak from Harry Potter, it uses computer vision techniques to make a specific color in a video feed 
           (e.g. blue) invisible by replacing it with a previously captured background. "
           githubUrl="https://github.com/chasemira/Invisibility-Cloak"
         /> 
